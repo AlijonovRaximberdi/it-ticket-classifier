@@ -1,0 +1,25 @@
+text,label
+Ofisda Wi-Fi ulanmayapti,NETWORK
+VPN ga ulanganda xato chiqyapti,NETWORK
+"Internet juda sekin ishlayapti, sahifalar ochilmayapti",NETWORK
+"Parolimni unutdim, tizimga kirolmayapman",ACCOUNT_ACCESS
+Akkauntim bloklanib qoldi,ACCOUNT_ACCESS
+"2FA kodi kelmayapti, kirolmayapman",ACCOUNT_ACCESS
+Excel fayl ochilganda dastur yopilib qolyapti,SOFTWARE
+Dasturni o'rnatganda xato chiqdi,SOFTWARE
+Windows yangilanishi tugamay qotib qoldi,SOFTWARE
+Printer qog'ozni tortib olmayapti,HARDWARE
+Noutbuk zaryad olmayapti,HARDWARE
+Monitor ekrani miltillayapti,HARDWARE
+Outlook yangi xatlarni qabul qilmayapti,EMAIL
+Yuborgan xatlarim outbox da qolib ketyapti,EMAIL
+Kalendardagi taklifnoma kelmadi,EMAIL
+Menga CRM tizimiga kirish huquqi kerak,ACCESS_REQUEST
+Yangi xodim uchun Jira litsenziyasini oching,ACCESS_REQUEST
+Umumiy papkaga yozish ruxsati so'rayman,ACCESS_REQUEST
+"Shubhali havolali xat keldi, bosib yubordim",SECURITY
+"Kompyuterda virus bor shekilli, fayllar shifrlanyapti",SECURITY
+Akkauntimdan men yubormagan xatlar ketgan,SECURITY
+Yangi sichqoncha buyurtma qilmoqchiman,OTHER
+IT-trening qachon bo'lishini bilmoqchiman,OTHER
+Ish stolimni boshqa xonaga ko'chirish kerak,OTHER

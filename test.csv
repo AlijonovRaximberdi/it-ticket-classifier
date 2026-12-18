@@ -1,0 +1,49 @@
+text,label
+"Wi-Fi bor, lekin internet yo'q",NETWORK
+"VPN ulanmayapti, 809 xatosi",NETWORK
+Tarmoq uzilib-uzilib qolyapti,NETWORK
+"Ofisda internet sekin, video ochilmayapti",NETWORK
+"Router o'chib qolganga o'xshaydi, internet yo'q",NETWORK
+"Masofadan ishlayapman, VPN orqali serverga kirib bo'lmayapti",NETWORK
+"Parolni almashtirmoqchi edim, kod kelmayapti",ACCOUNT_ACCESS
+Akkauntim 3 marta xato kiritgandan keyin bloklandi,ACCOUNT_ACCESS
+"Tizimga kirolmayapman, parol noto'g'ri deyapti",ACCOUNT_ACCESS
+"Telefon almashtirdim, 2FA ilovasi ishlamayapti",ACCOUNT_ACCESS
+Login qilganda akkaunt qulflangan deb chiqyapti,ACCOUNT_ACCESS
+"Parolim muddati tugabdi, yangilab bering",ACCOUNT_ACCESS
+Word hujjatni saqlaganda dastur qotib qoldi,SOFTWARE
+"Zoom ni o'rnatib bo'lmayapti, xato beryapti",SOFTWARE
+Antivirus yangilanishi 80 foizda to'xtadi,SOFTWARE
+Photoshop ochilganda yopilib qolyapti,SOFTWARE
+Dastur versiyasini yangilagandan keyin ishlamay qoldi,SOFTWARE
+Chrome brauzeri ochilmayapti,SOFTWARE
+"Printer ulanmayapti, qizil chiroq yonyapti",HARDWARE
+Klaviatura tugmalari ishlamayapti,HARDWARE
+"Kompyuter yoqilmayapti, ekran qora",HARDWARE
+Noutbukning batareyasi tez tugayapti,HARDWARE
+Skaner hujjatni o'qimayapti,HARDWARE
+Sichqoncha kursori qotib qolyapti,HARDWARE
+Outlook parol so'rayveradi,EMAIL
+Xatlarim yuborilmayapti,EMAIL
+"Pochta qutim to'lib qoldi, xat kelmayapti",EMAIL
+Uchrashuv taklifnomasi kalendarda ko'rinmayapti,EMAIL
+Elektron pochtadagi ilova fayl ochilmayapti,EMAIL
+Pochtamga yangi xatlar kech kelyapti,EMAIL
+Buxgalteriya jildiga o'qish huquqi kerak,ACCESS_REQUEST
+Yangi xodim uchun 1C ga ruxsat bering,ACCESS_REQUEST
+Hisobotlar papkasiga yozish huquqi so'rayman,ACCESS_REQUEST
+Menga Confluence litsenziyasi kerak,ACCESS_REQUEST
+Loyiha uchun GitHub tashkilotiga kirishga ruxsat so'rayman,ACCESS_REQUEST
+Yangi bo'lim xodimlariga ERP ga kirish huquqini oching,ACCESS_REQUEST
+"Bank nomidan xat keldi, kartani tasdiqlang deyapti",SECURITY
+Kompyuterda ruxsatsiz dastur paydo bo'ldi,SECURITY
+"Fishing xat bo'lishi mumkin, havolani bosib yubordim",SECURITY
+Akkauntimga begona joydan kirishgan,SECURITY
+Fayllarim virus tufayli shifrlanib qoldi,SECURITY
+"Shubhali ilova fayli ochilib, kompyuter sekinlashdi",SECURITY
+Stol uchun yangi klaviatura buyurtma qilmoqchiman,OTHER
+IT-xizmat ish vaqti qanday?,OTHER
+Ofis xonasini ko'chirishda yordam kerak,OTHER
+Yangi xodim uchun kompyuter tayyorlash muddati qancha?,OTHER
+Proyektor qayerda saqlanadi?,OTHER
+Texnika inventarizatsiyasi qachon bo'ladi?,OTHER
